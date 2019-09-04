@@ -5,6 +5,4 @@
 3. npm install -g @angular/cli@7
 
 
-# ngFor 重复自己
-
 
